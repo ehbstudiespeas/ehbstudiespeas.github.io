@@ -4,15 +4,31 @@
   "timezone": "America/New_York",
   "episodes": [
     {
+      "date": "2026-10-14",
+      "guest": "Jeff Bialas",
+      "title": "J&A Farm, Certified Naturally Grown vegetables in the Black Dirt Region",
+      "summary": "Jeff Bialas of J&A Farm shares a season recap and discusses growing vegetables and herbs in Orange County's Black Dirt Region. The conversation covers Certified Naturally Grown practices and certification, farmers markets and community-supported agriculture, and the challenges and future of farming on the Black Dirt.",
+      "topics": [
+        "Black Dirt farming",
+        "Certified Naturally Grown practices",
+        "Farmers markets and CSA",
+        "Season recap and farm resilience"
+      ],
+      "audioUrl": "",
+      "boxFolderId": "424896875382",
+      "boxShowNotesId": "2510124135791",
+      "boxAudioId": ""
+    },
+    {
       "date": "2026-10-07",
       "guest": "Dr. Katja Poveda & Dr. Scott McArt",
       "title": "Cornell pollinator and pest-management researchers",
       "summary": "Drs. Katja Poveda and Scott McArt discuss New York's Birds and Bees Protection Act. Scott covers research on neonicotinoid impacts on wildlife and pollinators, while Katja shares current New York research on seedcorn maggot and alternative management approaches that meet the new neonicotinoid regulations.",
       "topics": ["Birds and Bees Protection Act", "Neonicotinoid seed treatments", "Pollinators and wildlife", "Seedcorn maggot management"],
-      "audioUrl": "",
-      "boxFolderId": "",
-      "boxShowNotesId": "",
-      "boxAudioId": ""
+      "audioUrl": "assets/audio/farm-talk/2026-10-07-dr-katja-poveda-dr-scott-mcart.mp3",
+      "boxFolderId": "423325348129",
+      "boxShowNotesId": "2499756383250",
+      "boxAudioId": "2512295013370"
     },
     {
       "date": "2026-09-30",
@@ -20,10 +36,10 @@
       "title": "Orange County FSA Executive Director",
       "summary": "Kristen Lake, the new Orange County Executive Director for the USDA Farm Service Agency, discusses her past and present work with USDA/FSA, current and upcoming programs available to farmers, and her goals for the role in Orange County.",
       "topics": ["USDA Farm Service Agency", "FSA programs", "Farmer services", "Orange County agriculture"],
-      "audioUrl": "",
-      "boxFolderId": "",
-      "boxShowNotesId": "",
-      "boxAudioId": ""
+      "audioUrl": "assets/audio/farm-talk/2026-09-30-kristen-lake.mp3",
+      "boxFolderId": "422617202170",
+      "boxShowNotesId": "2495385798635",
+      "boxAudioId": "2512298606121"
     },
     {
       "date": "2026-09-23",
@@ -31,10 +47,10 @@
       "title": "Cornell PhD candidates in plant pathology and horticulture",
       "summary": "Emma Scales and Hannah Frank discuss local science journalism and grape-vine soil health. Emma shares the Innovations in Science project, which connects local communities with research stories, while Hannah explains her Finger Lakes vineyard research on arbuscular mycorrhizal fungi and practices that can promote beneficial soil microbiomes.",
       "topics": ["Science journalism", "Bacterial endosymbionts", "Vineyard soil health", "Arbuscular mycorrhizal fungi"],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/farm-talk/2026-09-23-emma-scales-hannah-frank.mp3",
       "boxFolderId": "420328950766",
       "boxShowNotesId": "2481870234815",
-      "boxAudioId": ""
+      "boxAudioId": "2512297868812"
     },
     {
       "date": "2026-09-16",
@@ -42,10 +58,10 @@
       "title": "Cornell cover-crop, soil microbiome, and pest-suppression researcher",
       "summary": "Zoe Economos discusses Cornell research on cover cropping, soil microbial communities, plant defenses, and pest suppression in dry beans. The conversation covers field studies at Farm Hub in the Hudson Valley and Musgrave Research Farm in the Finger Lakes, plus lab experiments that reveal how different cover crops can affect pest populations in the following year.",
       "topics": ["Cover crops", "Soil microbiomes", "Plant defenses", "Pest suppression"],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/farm-talk/2026-09-16-zoe-economos.mp3",
       "boxFolderId": "416650669786",
       "boxShowNotesId": "2468580536515",
-      "boxAudioId": ""
+      "boxAudioId": "2512299419839"
     },
     {
       "date": "2026-09-09",
