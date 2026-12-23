@@ -4,6 +4,118 @@
   "timezone": "America/New_York",
   "episodes": [
     {
+      "date": "2026-12-02",
+      "guest": "Bobby Perillo, Douglas Leavens & Lucas Smith",
+      "title": "Culinary Institute of America and Cornell Agricultural Workforce Development",
+      "summary": "Professor Bobby Perillo and student Douglas Leavens share how the Culinary Institute of America's Farm-to-Table program connects students with local produce and community projects. Lucas Smith explains who can attend Cornell's Labor Roadshow and how to register.",
+      "topics": [
+        "Farm-to-table education",
+        "Local produce",
+        "Community projects",
+        "Labor Roadshow"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-12-02-bobby-perillo-douglas-leavens-lucas-smith.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-11-25",
+      "guest": "Dr. Natalie Constancio",
+      "title": "Entomologist at The Ohio State University",
+      "summary": "Dr. Natalie Constancio discusses her research on thrips in onions, from graduate work at Michigan State to her current work at Ohio State. She also describes how grape growers are helping researchers study spotted lanternfly.",
+      "topics": [
+        "Onions",
+        "Thrips",
+        "Grape production",
+        "Spotted lanternfly"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-11-25-dr-natalie-constancio.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-11-18",
+      "guest": "Matt Jones",
+      "title": "Washington farmer and organic agriculture researcher",
+      "summary": "Matt Jones discusses what dung beetles do on farms, his own experience farming in Washington State and what he learned from a national survey of organic producers.",
+      "topics": [
+        "Dung beetles",
+        "Washington farming",
+        "Organic agriculture",
+        "Farmer surveys"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-11-18-matt-jones.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-11-11",
+      "guest": "Chris Pawelski",
+      "title": "Black Dirt onion farmer and advocate",
+      "summary": "Chris Pawelski recalls how Canadian trade policies, Hurricane Irene and the pandemic affected his family's onion farm. He explains why he advocates for changes to crop insurance for farmers.",
+      "topics": [
+        "Onion farming",
+        "Black Dirt Region",
+        "Crop insurance",
+        "Farm advocacy"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-11-11-chris-pawelski.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-11-04",
+      "guest": "Stiles Najac & Carolyn Coletti",
+      "title": "Cornell Cooperative Extension Orange County",
+      "summary": "Stiles Najac and Carolyn Coletti explain how volunteers harvest surplus produce from local farms for food pantries and soup kitchens. They introduce the GleanMobile program and the Big Glean.",
+      "topics": [
+        "Gleaning",
+        "Food access",
+        "Farm partnerships",
+        "Volunteering"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-11-04-stiles-najac-carolyn-coletti.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-10-28",
+      "guest": "Adam Sharifi",
+      "title": "Cornell Sustainable Cropping Systems Lab",
+      "summary": "How many dry bean seeds should an organic grower plant per acre? Cornell PhD candidate Adam Sharifi explains how seeding density affects weed suppression, yield and financial returns.",
+      "topics": [
+        "Organic dry beans",
+        "Seeding density",
+        "Weed suppression",
+        "Farm profitability"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-10-28-adam-sharifi.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
+      "date": "2026-10-21",
+      "guest": "Orion Russell Blake",
+      "title": "Drowned Lands Farm",
+      "summary": "Orion Russell Blake describes growing about ten varieties of rice in the Black Dirt Region, using floating plants that fix nitrogen, and improving soil health. He also previews the Wallkill River Summit.",
+      "topics": [
+        "Rice production",
+        "Black Dirt Region",
+        "Soil health",
+        "Wallkill River Summit"
+      ],
+      "audioUrl": "assets/audio/farm-talk/2026-10-21-orion-russell-blake.mp3",
+      "boxFolderId": "",
+      "boxShowNotesId": "",
+      "boxAudioId": ""
+    },
+    {
       "date": "2026-10-14",
       "guest": "Jeff Bialas",
       "title": "J&A Farm, Certified Naturally Grown vegetables in the Black Dirt Region",
@@ -14,7 +126,7 @@
         "Farmers markets and CSA",
         "Season recap and farm resilience"
       ],
-      "audioUrl": "",
+      "audioUrl": "assets/audio/farm-talk/2026-10-14-jeff-bialas.mp3",
       "boxFolderId": "424896875382",
       "boxShowNotesId": "2510124135791",
       "boxAudioId": ""
